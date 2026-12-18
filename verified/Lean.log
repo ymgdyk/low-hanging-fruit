@@ -1,0 +1,3 @@
+'H30.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H30.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H30.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
