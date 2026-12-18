@@ -1,0 +1,2 @@
+'Certs.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Certs.endpoint' does not depend on any axioms
